@@ -1,0 +1,29 @@
+{
+   "extends": "@vue/tsconfig/tsconfig.json",
+   "compilerOptions": {
+      "moduleResolution": "Bundler",
+      "module": "ESNext",
+      "target": "ESNext",
+      "verbatimModuleSyntax": true,
+      "preserveValueImports": false,
+      "importsNotUsedAsValues": "remove",
+      "sourceMap": true,
+      "baseUrl": ".",
+      "paths": {
+         "@/*": ["./src/*"]
+      },
+      "lib": ["esnext", "dom"],
+      "types": ["vite/client", "@dcloudio/types", "miniprogram-api-typings", "@uni-helper/uni-app-types"]
+   },
+   "vueCompilerOptions": {
+      "plugins": ["@uni-helper/uni-app-types/volar-plugin"]
+   },
+   "include": [
+      "src/**/*.ts",
+      "src/**/*.d.ts",
+      "src/**/*.tsx",
+      "src/**/*.vue",
+      "*.d.ts",
+      "src/plugins/vite-plugin-download-css.ts"
+   ]
+}

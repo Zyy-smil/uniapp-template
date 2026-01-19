@@ -1,0 +1,24 @@
+{
+   // 配置语言的文件关联
+   "files.associations": {
+      "pages.json": "jsonc", // pages.json 可以写注释
+      "manifest.json": "jsonc" // manifest.json 可以写注释
+   },
+   // 配置默认的代码格式化工具
+   "editor.defaultFormatter": "esbenp.prettier-vscode",
+   "[vue]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+   },
+   "[javascript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+   },
+   "[typescript]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+   },
+   "[json]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+   },
+   "[jsonc]": {
+      "editor.defaultFormatter": "esbenp.prettier-vscode"
+   }
+}

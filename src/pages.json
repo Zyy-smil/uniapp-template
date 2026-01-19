@@ -1,0 +1,65 @@
+{
+   "easycom": {
+      "autoscan": true,
+      "custom": {
+         "Tabbar": "@/Layout/Tabbar/index.vue",
+         "^Com-(.*)$": "@/components/$1/index.vue"
+      }
+   },
+   "pages": [
+      //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+      {
+         "path": "pages/index/index",
+         "type": "page",
+         "style": {
+            "navigationStyle": "custom"
+         }
+      },
+      {
+         "path": "pages/my/index",
+         "type": "page",
+         "style": {
+            "navigationStyle": "custom"
+         }
+      }
+   ],
+   "tabBar": {
+      "custom": true,
+      "backgroundColor": "#fff",
+      "color": "#EEF7FF",
+      "selectedColor": "#EEF7FF",
+      "list": [
+         {
+            "pagePath": "pages/index/index",
+            "text": "首页"
+         },
+         {
+            "pagePath": "pages/my/index",
+            "text": "我的"
+         }
+      ]
+   },
+   "subPackages": [
+      {
+         "root": "Packages",
+         "pages": [
+            {
+               "path": "login/index",
+               "style": {
+                  "navigationStyle": "custom"
+               }
+            }
+         ]
+      }
+   ],
+   "globalStyle": {
+      "disableScroll": true,
+      "navigationBarTextStyle": "white",
+      "navigationBarTitleText": "AI智能消除",
+      "navigationBarBackgroundColor": "#000B26",
+      "backgroundColor": "#fff",
+      "app-plus": {
+         "softinputMode": "adjustResize"
+      }
+   }
+}
