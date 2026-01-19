@@ -1,7 +1,7 @@
 <template>
    <Tabbar>
       <div class="page-home-wrapper">
-         <ComCustomPage :showCollect="true">
+         <Com-CustomPage :showCollect="true">
             <template #header>
                <div class="page-home-wrapper__header">
                   <div class="header-txt">首页</div>
@@ -11,7 +11,7 @@
                <div class="page-home-wrapper__content">home</div>
             </template>
             <template #footer></template>
-         </ComCustomPage>
+         </Com-CustomPage>
       </div>
    </Tabbar>
 </template>

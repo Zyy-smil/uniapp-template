@@ -1,5 +1,6 @@
-import { type CustomRequestOptions, type Method, type IResponse, RequestUrlEnum, API_BASE_URLS } from '@/types/request';
+import type { CustomRequestOptions, Method, IResponse } from '@/types/request';
 import { logout, getCookie, removeCookie } from './utils';
+import { API_BASE_URLS, RequestUrlEnum } from './requestConfig';
 
 function createRequest(type: RequestUrlEnum = RequestUrlEnum.BASE) {
    const baseUrl = API_BASE_URLS[type];
