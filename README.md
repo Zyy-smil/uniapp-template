@@ -1,4 +1,4 @@
-# quick-tools-applet
+# uniapp-template
 
 这是一个基于 **Vue 3** + **TypeScript** + **Vite** + **Uni-app** 构建的小程序/APP 项目模板。它集成了常用的配置和插件，旨在提供一个快速开发的起点。
 
